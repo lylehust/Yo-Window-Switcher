@@ -2,7 +2,7 @@
 
 ![App Screenshot](YoWindowSwitcher.png)
 
-A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floating frosted-glass panel showing all open windows with Vimium-style hint labels — press the hint key to switch to that window instantly.
+A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floating frosted-glass panel showing all open windows with Vim-style hint labels — press the hint key to switch to that window instantly.
 
 ## How It Works
 
@@ -17,7 +17,7 @@ A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floati
 - **Per-window switching** — each on-screen window gets its own entry
 - **Dynamic column layout** — 2 to 6 columns, automatically chosen to maximize thumbnail size while filling the panel
 - **Floating frosted-glass panel** — semi-transparent, centered, 80% width, 90% height
-- **Vimium-style hints** — home row keys first for fastest reach
+- **Vim-style hints** — home row keys first for fastest reach
 - **Customizable hints** — font, size, color, badge size/color, and position (center or any corner)
 - **Customizable hotkey** — record any key combination in Preferences
 - **Launch at Login** — toggle in the menu bar
