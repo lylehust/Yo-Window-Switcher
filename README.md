@@ -66,6 +66,7 @@ Yo Window Switcher is free to try for **14 days**. After that it is a **one-time
 
 ## Version History
 
+**1.0** — Fixed: trial days left now counts calendar days and decreases at midnight instead of only after 24 hours  
 **0.9.5** — Preferences shows the trial days left; after the trial, a once-a-day reminder window with Buy License  
 **0.9.4** — Choosing the app's own Preferences window in the switcher now brings it to the front too  
 **0.9.3** — Moving the pointer to the center of the chosen window when switching (multi-monitor friendly)  
