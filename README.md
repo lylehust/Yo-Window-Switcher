@@ -23,6 +23,7 @@ A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floati
 - **Launch at Login** — toggle in the menu bar
 - **Conflict detection** — warns if shortcut conflicts with system shortcuts
 - **Menu bar only** — no Dock icon, always running, lightweight
+- **Automatic update checks** — "Check for Updates…" in the menu, plus a once-a-day background check (toggle in Preferences)
 - **Universal binary** — works on Apple Silicon and Intel Macs
 - **Multi-monitor aware** — selecting a window moves the pointer to its center, so the window comes forward on its own display
 - **Preferences window in the switcher** — the app's own Preferences window is listed like any other window
@@ -66,7 +67,7 @@ Yo Window Switcher is free to try for **14 days**. After that it is a **one-time
 
 ## Version History
 
-**1.0** — Fixed: trial days left now counts calendar days and decreases at midnight instead of only after 24 hours  
+**0.9.6** — Automatic update checks (once per day, toggle in Preferences) and "Check for Updates…" in the menu  
 **0.9.5** — Preferences shows the trial days left; after the trial, a once-a-day reminder window with Buy License  
 **0.9.4** — Choosing the app's own Preferences window in the switcher now brings it to the front too  
 **0.9.3** — Moving the pointer to the center of the chosen window when switching (multi-monitor friendly)  
