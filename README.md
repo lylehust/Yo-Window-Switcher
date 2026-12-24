@@ -20,7 +20,7 @@ A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floati
 
 Up to 10 windows can have a shortcut (**⌥0–⌥9**). **M** is reserved for assigning shortcuts, so it is not used as a window hint. Press **Escape** while assigning to cancel.
 
-![Shortcut Panel](Shortcut%20Panel.png)
+![Shortcut Panel](ShortcutPanel.png)
 
 ## Features
 

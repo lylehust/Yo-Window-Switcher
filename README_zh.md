@@ -20,7 +20,7 @@
 
 最多可为 10 个窗口分配快捷键（**⌥0–⌥9**）。**M** 保留用于分配快捷键，因此不再作为窗口提示键。分配过程中按 **Escape** 可取消。
 
-![Shortcut Panel](Shortcut%20Panel.png)
+![Shortcut Panel](ShortcutPanel.png)
 
 ## 功能特性
 
