@@ -9,7 +9,18 @@ A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floati
 1. Press **Option+w** (customizable) to open the switcher panel
 2. Each open window gets a hint key label (A, S, D, F, ...)
 3. Press the hint key to switch to that window
-4. Press **Escape** or hotkey to dismiss
+4. Press **Escape** or the hotkey to dismiss
+
+### Window shortcuts
+
+1. With the switcher open, press **M**, then a window's hint key, then **0–9** — for example **M**, **S**, **2** assigns **⌥2** to the window hinted **S**
+2. Press the assigned shortcut (e.g. **⌥2**) at any time to switch directly to that window
+3. Press **⇧⌥W** (customizable) to open the **Shortcut Panel** — thumbnails of the windows with assigned shortcuts, each with its shortcut and a **Clear** button, plus **Clear All** at the bottom
+4. Press **Escape** to close the Shortcut Panel
+
+Up to 10 windows can have a shortcut (**⌥0–⌥9**). **M** is reserved for assigning shortcuts, so it is not used as a window hint. Press **Escape** while assigning to cancel.
+
+![Shortcut Panel](Shortcut%20Panel.png)
 
 ## Features
 
@@ -20,7 +31,8 @@ A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floati
 - **Vim-style hints** — home row keys first for fastest reach
 - **Customizable hints** — font, size, color, badge size/color, and position (center or any corner)
 - **Customizable hotkey** — record any key combination in Preferences
-- **Window shortcuts** — assign ⌥0–⌥9 to windows (M → hint → digit in the switcher) and manage them in the Shortcut Panel (⇧⌥W, customizable)
+- **Window shortcuts** — assign ⌥0–⌥9 to up to 10 windows: press M, a window's hint key, then 0–9; press the shortcut anytime to switch directly
+- **Shortcut Panel** — ⇧⌥W (customizable) shows thumbnailed windows with shortcuts, with Clear and Clear All
 - **Launch at Login** — toggle in the menu bar
 - **Conflict detection** — warns if shortcut conflicts with system shortcuts
 - **Menu bar only** — no Dock icon, always running, lightweight
@@ -61,6 +73,11 @@ Yo Window Switcher is free to try for **14 days**. After that it is a **one-time
 |--------|----------|
 | Open window switcher | Option+w |
 | Switch to window | Press the hint key |
+| Assign a window shortcut | In the switcher: M → window hint key → 0–9 |
+| Switch with an assigned shortcut | Option+0 … Option+9 |
+| Open Shortcut Panel | Shift+Option+W |
+| Clear a window shortcut | Shortcut Panel → Clear |
+| Clear all window shortcuts | Shortcut Panel → Clear All |
 | Dismiss panel | Escape/hotkey |
 | Preferences | Menu bar → Preferences... |
 | Buy a license | Menu bar → Buy License… |
