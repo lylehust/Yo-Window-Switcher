@@ -20,6 +20,7 @@ A keyboard-driven window switcher for macOS. Press a hotkey to bring up a floati
 - **Vim-style hints** — home row keys first for fastest reach
 - **Customizable hints** — font, size, color, badge size/color, and position (center or any corner)
 - **Customizable hotkey** — record any key combination in Preferences
+- **Window shortcuts** — assign ⌥0–⌥9 to windows (M → hint → digit in the switcher) and manage them in the Shortcut Panel (⇧⌥W, customizable)
 - **Launch at Login** — toggle in the menu bar
 - **Conflict detection** — warns if shortcut conflicts with system shortcuts
 - **Menu bar only** — no Dock icon, always running, lightweight
@@ -67,6 +68,7 @@ Yo Window Switcher is free to try for **14 days**. After that it is a **one-time
 
 ## Version History
 
+**0.9.7** — Window shortcuts: assign ⌥0–⌥9 to windows (M → hint → digit) and manage them in the Shortcut Panel (⇧⌥W, customizable) with Clear and Clear All  
 **0.9.6** — Automatic update checks (once per day, toggle in Preferences) and "Check for Updates…" in the menu  
 **0.9.5** — Preferences shows the trial days left; after the trial, a once-a-day reminder window with Buy License  
 **0.9.4** — Choosing the app's own Preferences window in the switcher now brings it to the front too  
